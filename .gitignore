@@ -31,7 +31,6 @@ local.properties
 
 # Visual Studio Code
 #
-.vscode/
 
 # node.js
 #
@@ -63,5 +62,5 @@ buck-out/
 /ios/Pods/
 
 # react-native-config codegen
-.env
 ios/tmp.xcconfig
+config.bat
