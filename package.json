@@ -16,7 +16,7 @@
     "@react-navigation/bottom-tabs": "^6.0.5",
     "axios": "^0.21.1",
     "react": "16.13.1",
-    "react-native": "0.63.4",
+    "react-native": "0.89.1",
     "react-native-config": "^1.4.2",
     "react-native-navigation": "^7.8.4",
     "react-native-navigation-hooks": "^6.2.0",
